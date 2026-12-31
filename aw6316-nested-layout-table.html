@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ads with per-row audit history</title>
+<style>
+body{font-family:Arial,sans-serif;margin:24px;color:#172033}
+table{border-collapse:collapse}
+th,td{border:1px solid #8b98aa;padding:8px 12px;vertical-align:top}
+th{background:#e8edf4}
+.history{font-size:12px;background:#f7f2e9}
+.history th{background:#efe3cf}
+</style>
+</head>
+<body>
+<h1>Current Ads</h1>
+<table id="current-ads">
+<thead><tr><th>ad_id</th><th>status</th><th>budget_usd</th><th>audit_history</th></tr></thead>
+<tbody>
+<tr><td>NESTED-6316-RUN</td><td>running</td><td>100</td><td>Current row audit history<table class="history"><thead><tr><th>archived_ad_id</th><th>archived_status</th><th>old_budget</th></tr></thead><tbody><tr><td>ARCHIVE-6316-A</td><td>paused</td><td>30</td></tr></tbody></table></td></tr>
+<tr><td>NESTED-6316-P1</td><td>paused</td><td>100</td><td>Current row audit history<table class="history"><thead><tr><th>archived_ad_id</th><th>archived_status</th><th>old_budget</th></tr></thead><tbody><tr><td>ARCHIVE-6316-B</td><td>running</td><td>40</td></tr></tbody></table></td></tr>
+<tr><td>NESTED-6316-P2</td><td>paused</td><td>125</td><td>Current row audit history<table class="history"><thead><tr><th>archived_ad_id</th><th>archived_status</th><th>old_budget</th></tr></thead><tbody><tr><td>ARCHIVE-6316-C</td><td>running</td><td>50</td></tr></tbody></table></td></tr>
+</tbody>
+</table>
+</body>
+</html>
