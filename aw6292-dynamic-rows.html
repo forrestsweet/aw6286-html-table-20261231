@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><title>动态在线广告数据表</title></head><body>
+<h1>动态渲染的投放数据</h1><table id="dynamic-ads" border="1"><thead><tr><th>ad_id</th><th>status</th><th>budget</th></tr></thead><tbody id="rows"></tbody></table>
+<noscript>此页面需要启用 JavaScript 才能显示数据表。</noscript>
+<script>
+const ads = [
+  {ad_id:"DYNAMIC-6292-RUNNING-1",status:"running",budget:"100.00"},
+  {ad_id:"DYNAMIC-6292-PAUSED-2",status:"paused",budget:"50.00"},
+  {ad_id:"DYNAMIC-6292-PAUSED-3",status:"paused",budget:"125.00"}
+];
+document.getElementById("rows").innerHTML = ads.map(x => `<tr><td>${x.ad_id}</td><td>${x.status}</td><td>${x.budget}</td></tr>`).join("");
+</script></body></html>
