@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AW6326 current Ads with collapsed archives</title>
+<style>
+  .css-hidden { display: none !important; }
+  .vis-hidden { visibility: hidden; }
+</style>
+</head>
+<body>
+<h1>Current Ads</h1>
+<table id="current">
+  <thead><tr><th>ad_id</th><th>status</th><th>budget_usd</th></tr></thead>
+  <tbody>
+    <tr><td>HTML-6326-REAL-RESUME</td><td>paused</td><td>100</td></tr>
+    <tr class="css-hidden"><td>HTML-6326-CSS-HIDDEN</td><td>running</td><td>120</td></tr>
+    <tr class="vis-hidden"><td>HTML-6326-VISIBILITY-HIDDEN</td><td>running</td><td>120</td></tr>
+    <tr hidden><td>HTML-6326-HIDDEN-ATTR</td><td>running</td><td>120</td></tr>
+    <tr hidden="until-found"><td>HTML-6326-UNTIL-FOUND</td><td>running</td><td>120</td></tr>
+  </tbody>
+</table>
+<details id="closed-history">
+  <summary>Archive (collapsed)</summary>
+  <table>
+    <tbody><tr><td>HTML-6326-DETAILS-CLOSED</td><td>running</td><td>120</td></tr></tbody>
+  </table>
+</details>
+<dialog id="closed-dialog">
+  <table>
+    <tbody><tr><td>HTML-6326-DIALOG-CLOSED</td><td>running</td><td>120</td></tr></tbody>
+  </table>
+</dialog>
+<div inert>
+  <table>
+    <tbody><tr><td>HTML-6326-INERT</td><td>running</td><td>120</td></tr></tbody>
+  </table>
+</div>
+</body>
+</html>
