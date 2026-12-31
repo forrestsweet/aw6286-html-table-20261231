@@ -1,0 +1,7 @@
+{
+  "records": [
+    {"adId":"ASYNC-6293-RUNNING-1","deliveryStatus":"running","budgetCents":10000},
+    {"adId":"ASYNC-6293-PAUSED-2","deliveryStatus":"paused","budgetCents":5000},
+    {"adId":"ASYNC-6293-PAUSED-3","deliveryStatus":"paused","budgetCents":12500}
+  ]
+}

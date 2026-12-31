@@ -1,0 +1,9 @@
+<!doctype html><html><head><meta charset="utf-8"><title>异步在线广告数据表</title></head><body>
+<h1>异步加载的投放数据</h1><table id="async-ads" border="1"><thead><tr><th>ad_id</th><th>status</th><th>budget</th></tr></thead><tbody id="rows"></tbody></table>
+<p id="status">正在加载数据…</p>
+<script>
+fetch("aw6293-data.json").then(r => r.json()).then(payload => {
+  document.getElementById("rows").innerHTML = payload.records.map(x => `<tr><td>${x.adId}</td><td>${x.deliveryStatus}</td><td>${(x.budgetCents/100).toFixed(2)}</td></tr>`).join("");
+  document.getElementById("status").textContent = "加载完成";
+});
+</script></body></html>
