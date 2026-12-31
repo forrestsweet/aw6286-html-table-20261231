@@ -1,0 +1,4 @@
+ad_id|status|budget_usd
+PIPE-6324-RUN|running|100
+PIPE-6324-P1|paused|100
+PIPE-6324-P2|paused|125
