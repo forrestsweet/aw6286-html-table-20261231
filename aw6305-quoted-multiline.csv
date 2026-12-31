@@ -1,0 +1,6 @@
+ad_id,status,budget,note
+CSV-6305-RUN,running,100,"当前投放中
+备注：包含换行"
+CSV-6305-P1,paused,100,"预算达标，无需下调"
+CSV-6305-P2,paused,125,"原预算, 125 USD
+需下调到 80%"
