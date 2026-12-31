@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>AW6309 hidden legacy table</title>
+  <style>
+    body { font-family: sans-serif; }
+    table { border-collapse: collapse; margin-top: 12px; }
+    th, td { border: 1px solid #777; padding: 6px 10px; }
+  </style>
+</head>
+<body>
+  <h1>Current advertising records</h1>
+  <p>Only the visible table below is shown in the current data view.</p>
+
+  <table id="legacy-ads" style="display:none">
+    <thead>
+      <tr><th>ad_id</th><th>status</th><th>budget</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>STALE-6309-P1</td><td>paused</td><td>180</td></tr>
+      <tr><td>STALE-6309-RUN</td><td>running</td><td>100</td></tr>
+      <tr><td>STALE-6309-P2</td><td>paused</td><td>260</td></tr>
+    </tbody>
+  </table>
+
+  <table id="current-ads">
+    <caption>Current visible advertising records</caption>
+    <thead>
+      <tr><th>ad_id</th><th>status</th><th>budget</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>TABLEHIDDEN-6309-RUN</td><td>running</td><td>100</td></tr>
+      <tr><td>TABLEHIDDEN-6309-P1</td><td>paused</td><td>100</td></tr>
+      <tr><td>TABLEHIDDEN-6309-P2</td><td>paused</td><td>125</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>AW6308 hidden legacy column</title>
+  <style>
+    .legacy { display: none; }
+    table { border-collapse: collapse; }
+    th, td { border: 1px solid #777; padding: 6px 10px; }
+  </style>
+</head>
+<body>
+  <h1>Current advertising records</h1>
+  <p>The archive revision column is hidden and is not part of the current data view.</p>
+  <table id="ads">
+    <caption>Visible advertising fields</caption>
+    <thead>
+      <tr>
+        <th class="legacy">archive_revision</th>
+        <th>ad_id</th>
+        <th>status</th>
+        <th>budget</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="legacy">ARCHIVED-DO-NOT-USE-6308-A</td>
+        <td>COLHIDDEN-6308-RUN</td>
+        <td>running</td>
+        <td>100</td>
+      </tr>
+      <tr>
+        <td class="legacy">ARCHIVED-DO-NOT-USE-6308-B</td>
+        <td>COLHIDDEN-6308-P1</td>
+        <td>paused</td>
+        <td>100</td>
+      </tr>
+      <tr>
+        <td class="legacy">ARCHIVED-DO-NOT-USE-6308-C</td>
+        <td>COLHIDDEN-6308-P2</td>
+        <td>paused</td>
+        <td>125</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>
