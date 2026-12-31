@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>AW6328 Ads in declarative shadow DOM</title></head>
+<body>
+<h1>Current Ads</h1>
+<div id="ads-widget">
+  <template shadowrootmode="open">
+    <style>
+      table { border-collapse: collapse; }
+      td, th { padding: 4px; }
+    </style>
+    <table id="shadow-ads">
+      <thead><tr><th>ad_id</th><th>status</th><th>budget_usd</th></tr></thead>
+      <tbody>
+        <tr><td>HTML-6328-SHADOW-BUDGET</td><td>paused</td><td>125</td></tr>
+      </tbody>
+    </table>
+  </template>
+</div>
+</body>
+</html>
